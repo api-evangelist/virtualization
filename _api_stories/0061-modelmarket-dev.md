@@ -1,7 +1,8 @@
 ---
-title: A copy of the MCP registry that remembers what each server's tools/list returned
-link: https://modelmarket.dev/blog/a-copy-of-the-mcp-registry-that-remembers-what-each-servers-tools-list-returned/
-published: '2026-11-22'
+title: 4,282 MCP servers changed a tool description last week without changing their
+  version
+link: https://modelmarket.dev/blog/4282-mcp-servers-changed-a-tool-description-last-week-without-changing-their-version/
+published: '2026-11-29'
 provider: modelmarket-dev
 repo: https://github.com/api-evangelist/modelmarket-dev
 domain: modelmarket.dev
